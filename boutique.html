@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMIÈRE — Modern Living</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    /* ================= VARIABLES ================= */
+    :root {
+      --bg: #F5F0E8;
+      --text: #2C1A0E;
+      --muted: #6b5744;
+      --accent: #9B7B4E;
+      --font1: 'Cormorant Garamond', serif;
+      --font2: 'DM Sans', sans-serif;
+    }
+
+    /* ================= RESET ================= */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--font2);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ================= CONTAINER ================= */
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* ================= HEADER ================= */
+    header {
+      background: var(--bg);
+      padding: 15px 0;
+      border-bottom: 1px solid #ddd;
+      position: sticky;
+      top: 0;
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: var(--font1);
+      font-size: 24px;
+      letter-spacing: 3px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      text-transform: uppercase;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-family: var(--font1);
+      font-size: 60px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      margin: 15px 0;
+    }
+
+    /* ================= BUTTON ================= */
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: var(--text);
+      color: white;
+      font-size: 12px;
+      text-transform: uppercase;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: var(--accent);
+    }
+
+    /* ================= PRODUCTS ================= */
+    .products {
+      padding: 60px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #eee;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-img {
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: serif;
+      letter-spacing: 2px;
+      background: #eee;
+      color: #6b5744;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card h3 {
+      font-family: var(--font1);
+      margin-bottom: 5px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* ================= ABOUT ================= */
+    .about {
+      padding: 60px 0;
+      background: #e8dcc8;
+      text-align: center;
+    }
+
+    /* ================= FOOTER ================= */
+    footer {
+      background: #1a0f07;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+    }
+
+    /* ================= MOBILE ================= */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 40px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container header-inner">
+    <div class="logo">LUMIÈRE</div>
+
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Live with Intention</h1>
+  <p>Minimal modern objects for everyday living</p>
+  <a href="#products" class="btn">Shop Now</a>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="products container">
+  <div class="grid">
+
+    <!-- CARD 1 -->
+    <div class="card">
+            <img src="HeathCeramics_VasesObjects_PLP_Hero_02.avif" alt="">
+      <div class="card-content">
+        <h3>Vase</h3>
+        <p>Minimal ceramic handmade vase with elegant finish.</p>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" alt="">
+      <div class="card-content">
+        <h3>Chair</h3>
+        <p>Modern wooden chair design.</p>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511" alt="">
+      <div class="card-content">
+        <h3>Table</h3>
+        <p>Elegant minimal workspace table.</p>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36" alt="">
+      <div class="card-content">
+        <h3>Decor</h3>
+        <p>Modern home decorative object.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="container">
+    <h2>About Us</h2>
+    <p>We design simple, elegant and modern home objects that bring calm to your space.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <p>© 2026 LUMIÈRE — All rights reserved</p>
+</footer>
+
+</body>
+</html>
